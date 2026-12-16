@@ -16,7 +16,6 @@ dist
 !.env.example
 *.log
 .DS_Store
-docs/tickets/F-00-captures
 Dockerfile
 docker-compose.yml
 .dockerignore
