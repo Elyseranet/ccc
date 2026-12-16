@@ -37,3 +37,7 @@ visual-results
 
 # Marqueur de l'image de production (T-SEC-06) : posé par le Dockerfile, jamais committé ni copié depuis le contexte
 .ccc-production-image
+
+# Fichiers d agent (doc dans le coffre Obsidian)
+CLAUDE.md
+AGENTS.md
