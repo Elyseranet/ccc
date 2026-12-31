@@ -255,6 +255,8 @@ export const CCC_HH_BASE: IOrigamTheme = {
     // Pastilles (F-00q) : la maquette donne 4 px / 12 px de padding et une interligne de 1,3 (snug) pour du texte xs, soit 24,64 px de haut ; Origam fixe line-height: 1 et mesure la hauteur en content-box (`size` small : 24 px, padding 0 10 px).
     '--origam-chip---height-sm': 'calc(var(--origam-font__size---xs) * var(--origam-font__lineHeight---snug) + 2 * var(--origam-space---1))',
     '--origam-chip---padding-sm': 'var(--origam-space---3)',
+    // Bouton désactivé : depuis Origam 2.50 (#1097) il lit ce jeton ; la maquette veut le texte tertiaire, pas `fgDisabled`.
+    '--origam-btn---color-disabled': 'var(--origam-color__text---tertiary)',
     // Pagination (F-04-PAG) : page courante en or plein, les autres en texte secondaire.
     '--origam-pagination--primary---background-color': 'transparent',
     '--origam-pagination--primary---color': 'var(--origam-color__text---secondary)',

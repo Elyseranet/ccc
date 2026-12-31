@@ -475,8 +475,8 @@ defineExpose({})
   }
 
   &__field--full :deep(textarea) {
+    --origam-textarea-field__textarea---line-height: var(--origam-font__lineHeight---normal);
     padding: 0;
-    line-height: inherit;
   }
 
   &__cta {
