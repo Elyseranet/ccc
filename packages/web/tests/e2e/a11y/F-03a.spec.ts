@@ -92,6 +92,8 @@ test.describe('édition : accessibilité et comportement (F-03a)', () => {
   }
 
   test('Poules : un tableau légendé par poule, en-têtes de colonne, région défilante au clavier', async ({ page }) => {
+    // Origam ne nomme la région et ne pose le tabindex que si le tableau déborde (#1549).
+    await page.setViewportSize({ width: 390, height: 844 })
     await open(page, 'poules')
     const tables = page.locator('[data-cy^="edition-pool-"] table')
     expect(await tables.count()).toBeGreaterThan(0)
