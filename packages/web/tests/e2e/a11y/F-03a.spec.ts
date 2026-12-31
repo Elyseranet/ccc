@@ -97,7 +97,7 @@ test.describe('édition : accessibilité et comportement (F-03a)', () => {
     expect(await tables.count()).toBeGreaterThan(0)
     await expect(tables.first().locator('caption')).toBeVisible()
     await expect(tables.first().locator('thead th[scope="col"]').first()).toBeVisible()
-    await expect(page.locator('[data-cy="edition-groups"] section[tabindex="0"]').first()).toBeVisible()
+    await expect(page.locator('[data-cy="edition-groups"] .origam-table__wrapper[tabindex="0"]').first()).toBeVisible()
   })
 
   test('Bracket : région nommée et focalisable, seulement les tours publiés, liste alternative', async ({ page }) => {

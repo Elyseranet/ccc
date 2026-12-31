@@ -55,8 +55,6 @@
             v-show="isTableOpen"
             :id="tableId"
             class="palmares-evolution__scroll"
-            :aria-label="tableCaption"
-            tabindex="0"
           >
             <app-data-table
               hide-default-footer

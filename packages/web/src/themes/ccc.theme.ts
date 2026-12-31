@@ -31,8 +31,6 @@ import type { IOrigamTheme } from 'origam/interfaces'
  *   - `.origam-btn.origam-btn.origam-btn--variant-outlined, … --variant-ghost` (`--origam-btn---border-compensation: 0px` : depuis Origam 2.37.20 (#1261) les boutons outlined et ghost rétrécissent de 2 × le filet ; la maquette les garde à la largeur d'avant ; jeton interne, aucune prop) : à déposer chez Origam ;
  *   - `.origam-btn.origam-btn--variant-outlined.origam-btn--size-x-large` (filet compté dans le padding) :
  *     Elyseranet/origam#1261 ;
- *   - `.origam-table.origam-table[tabindex="0"]` et son `.origam-table__wrapper` (la racine focalisable devient le conteneur qui défile : le wrapper
- *     défilant n'accepte aucun `tabindex`) : fiche `docs/tickets/origam/table-conteneur-defilant-non-focalisable.md` (à déposer) ;
  *   - `.origam-table .origam-table__wrapper.origam-table__wrapper td` (séparateur de ligne en haut) :
  *     Elyseranet/origam#1262 ;
  *   - `.origam-breadcrumb .origam-breadcrumb__items.origam-breadcrumb__items` (interligne du fil d'Ariane,
@@ -136,6 +134,7 @@ export const CCC_HH_BASE: IOrigamTheme = {
       size: 'large',
       color: 'primary',
       bgColor: 'primary',
+      rounded: 'full',
       showFirstLastPage: false
     },
     'origam-breadcrumb': { density: 'compact', divider: '›' },

@@ -24,8 +24,6 @@
             v-for="table in tableViews"
             :key="table.id"
             class="edition-groups__scroll"
-            :aria-label="table.caption"
-            tabindex="0"
             :data-cy="table.dataCy"
           >
             <app-data-table

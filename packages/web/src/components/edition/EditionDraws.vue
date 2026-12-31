@@ -34,7 +34,7 @@
           rounded="xl"
           border
           elevation="md"
-          padding="6"
+          padding="var(--card---padding, var(--origam-space---6))"
           aria-labelledby="edition-draws-rec-pools-title"
           class="edition-draws__pools"
           data-cy="edition-draws-rec-pools"
@@ -170,7 +170,7 @@
         rounded="xl"
         border
         elevation="md"
-        padding="6"
+        padding="var(--card---padding, var(--origam-space---6))"
         aria-labelledby="edition-draws-pools-title"
         class="edition-draws__pools"
         data-cy="edition-draws-pools"
@@ -539,7 +539,7 @@ defineExpose({})
 
 @media (max-width: 760px) {
   .edition-draws__pools {
-    padding: var(--origam-space---5);
+    --card---padding: var(--origam-space---5);
   }
 
   .edition-draws__grid {

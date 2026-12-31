@@ -26,8 +26,6 @@
         />
         <section
           class="edition-matches__scroll"
-          :aria-label="caption"
-          tabindex="0"
           data-cy="edition-matches-scroll"
         >
           <app-data-table

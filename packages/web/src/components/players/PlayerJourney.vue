@@ -40,9 +40,7 @@
         <p class="sr-only">{{ chartNote }}</p>
         <app-data-table
           class="player-journey__table"
-          role="region"
-          tabindex="0"
-          :aria-label="tableScrollLabel"
+          :scrollable-label="tableScrollLabel"
           hide-default-footer
           :border="false"
           :caption="tableCaption"

@@ -29,8 +29,6 @@
       <template #default>
         <section
           class="participant-list__scroll"
-          :aria-label="caption"
-          tabindex="0"
           data-cy="participant-scroll"
         >
           <app-data-table
@@ -265,14 +263,6 @@ defineExpose({})
     font-size: var(--origam-font__size---xl);
     font-weight: var(--origam-font__weight---bold);
     line-height: var(--origam-font__lineHeight---tight);
-  }
-
-  &__scroll {
-    overflow-x: auto;
-
-    :deep(.origam-table__wrapper) {
-      overflow: visible;
-    }
   }
 
   &__cell {

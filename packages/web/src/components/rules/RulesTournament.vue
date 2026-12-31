@@ -22,7 +22,7 @@
           rounded="xl"
           border
           elevation="md"
-          padding="6"
+          padding="var(--card---padding, var(--origam-space---6))"
           class="rules-tournament__card"
           :data-cy="card.dataCy"
         >
@@ -176,7 +176,7 @@ defineExpose({})
   }
 
   .rules-tournament__card {
-    padding: var(--origam-space---5);
+    --card---padding: var(--origam-space---5);
   }
 }
 </style>

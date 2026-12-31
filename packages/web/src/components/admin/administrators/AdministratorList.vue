@@ -23,8 +23,6 @@
     </header>
     <section
       class="administrator-list__scroll"
-      :aria-label="caption"
-      tabindex="0"
       data-cy="administrator-scroll"
     >
       <app-data-table
@@ -255,14 +253,6 @@ defineExpose({})
     font-size: var(--origam-font__size---xl);
     font-weight: var(--origam-font__weight---bold);
     line-height: var(--origam-font__lineHeight---tight);
-  }
-
-  &__scroll {
-    overflow-x: auto;
-
-    :deep(.origam-table__wrapper) {
-      overflow: visible;
-    }
   }
 
   &__cell {

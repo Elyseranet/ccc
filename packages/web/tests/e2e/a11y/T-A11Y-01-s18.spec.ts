@@ -42,13 +42,13 @@ test.describe('régions qui défilent à 390 px', () => {
   test('joueur : le tableau du parcours défile, est nommé et focalisable', async ({ page }) => {
     await page.goto(PLAYER)
     await hydrated(page)
-    await expectScrollRegion(page, '[data-cy="player-journey-table"]')
+    await expectScrollRegion(page, '[data-cy="player-journey-table"] .origam-table__wrapper')
   })
 
   test('confidentialité : un tableau défile, est nommé et focalisable', async ({ page }) => {
     await page.goto('/confidentialite')
     await hydrated(page)
-    await expectScrollRegion(page, '.legal-page__table[tabindex="0"]')
+    await expectScrollRegion(page, '.legal-page__table .origam-table__wrapper[tabindex="0"]')
   })
 })
 

@@ -20,8 +20,6 @@
     <section
       v-if="hasRows"
       class="head-to-head-history__scroll"
-      :aria-label="caption"
-      tabindex="0"
       data-cy="head-to-head-scroll"
     >
       <app-data-table
