@@ -16,7 +16,6 @@
       rounded="xl"
       border
       elevation="md"
-      padding="var(--card---padding, var(--origam-space---6))"
       aria-labelledby="edition-podium-title"
       class="edition-summary__podium"
       data-cy="edition-podium"
@@ -112,7 +111,6 @@
       rounded="xl"
       border
       elevation="md"
-      padding="var(--card---padding, var(--origam-space---6))"
       aria-labelledby="edition-steps-title"
       class="edition-summary__steps"
       data-cy="edition-steps"
@@ -389,6 +387,14 @@ defineExpose({})
   }
 }
 
+.edition-summary__podium {
+  padding: var(--origam-space---6);
+}
+
+.edition-summary__steps {
+  padding: var(--origam-space---6);
+}
+
 @media (max-width: 1100px) {
   .edition-summary {
     grid-template-columns: 1fr;
@@ -400,7 +406,7 @@ defineExpose({})
   .edition-summary {
     &__podium,
     &__steps {
-      --card---padding: var(--origam-space---5);
+      padding: var(--origam-space---5);
     }
 
     &__rest,

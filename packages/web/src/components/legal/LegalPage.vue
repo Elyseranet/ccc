@@ -176,7 +176,6 @@
           border
           border-color="var(--origam-color__border---subtle)"
           elevation="md"
-          padding="var(--card---padding, var(--origam-space---6))"
           aria-labelledby="legal-related-title"
           data-cy="legal-related"
         >
@@ -408,9 +407,13 @@ defineExpose({})
   }
 }
 
+.legal-page__card {
+  padding: var(--origam-space---6);
+}
+
 @media (max-width: 760px) {
   .legal-page__card {
-    --card---padding: var(--origam-space---5);
+    padding: var(--origam-space---5);
   }
 }
 

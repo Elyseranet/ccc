@@ -76,7 +76,6 @@
         rounded="xl"
         border
         elevation="md"
-        padding="var(--card---padding, var(--origam-space---6))"
         class="rules-game__note"
         data-cy="rules-note"
       >
@@ -253,6 +252,10 @@ defineExpose({})
   }
 }
 
+.rules-game__note {
+  padding: var(--origam-space---6);
+}
+
 @media (max-width: 1100px) {
   .rules-game__steps {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -266,7 +269,7 @@ defineExpose({})
   }
 
   .rules-game__note {
-    --card---padding: var(--origam-space---5);
+    padding: var(--origam-space---5);
   }
 }
 

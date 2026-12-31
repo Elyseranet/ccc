@@ -22,7 +22,6 @@
           rounded="xl"
           border
           elevation="md"
-          padding="var(--card---padding, var(--origam-space---6))"
           class="rules-tournament__card"
           :data-cy="card.dataCy"
         >
@@ -164,6 +163,10 @@ defineExpose({})
   }
 }
 
+.rules-tournament__card {
+  padding: var(--origam-space---6);
+}
+
 @media (max-width: 1100px) {
   .rules-tournament__grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -176,7 +179,7 @@ defineExpose({})
   }
 
   .rules-tournament__card {
-    --card---padding: var(--origam-space---5);
+    padding: var(--origam-space---5);
   }
 }
 </style>

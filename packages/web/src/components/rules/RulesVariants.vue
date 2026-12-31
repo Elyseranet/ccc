@@ -27,7 +27,6 @@
           rounded="xl"
           border
           elevation="md"
-          padding="var(--card---padding, var(--origam-space---6))"
           class="rules-variants__card"
           :data-cy="variant.dataCy"
         >
@@ -157,6 +156,10 @@ defineExpose({})
   }
 }
 
+.rules-variants__card {
+  padding: var(--origam-space---6);
+}
+
 @media (max-width: 1100px) {
   .rules-variants__grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -169,7 +172,7 @@ defineExpose({})
   }
 
   .rules-variants__card {
-    --card---padding: var(--origam-space---5);
+    padding: var(--origam-space---5);
   }
 }
 </style>

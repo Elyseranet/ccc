@@ -181,7 +181,6 @@
         rounded="xl"
         border
         elevation="md"
-        padding="var(--card---padding, var(--origam-space---6))"
         class="draw-assignment__side-card"
         :aria-labelledby="`${titleId}-params`"
         data-cy="draw-side-params"
@@ -215,7 +214,6 @@
         rounded="xl"
         border
         elevation="md"
-        padding="var(--card---padding, var(--origam-space---6))"
         class="draw-assignment__side-card"
         :aria-labelledby="`${titleId}-rest`"
         data-cy="draw-rest"
@@ -262,7 +260,6 @@
         rounded="xl"
         border
         elevation="md"
-        padding="var(--card---padding, var(--origam-space---6))"
         class="draw-assignment__side-card"
         :aria-labelledby="`${titleId}-seeds`"
         data-cy="draw-seeds-list"
@@ -680,6 +677,10 @@ defineExpose({})
   45% { opacity: 1; transform: scale(1.06); background: var(--origam-color__action--primary---bg); color: var(--origam-color__action--primary---fg); }
 }
 
+.draw-assignment__side-card {
+  padding: var(--origam-space---6);
+}
+
 @media (max-width: 1200px) {
   .draw-assignment {
     grid-template-columns: minmax(0, 1fr);
@@ -688,7 +689,7 @@ defineExpose({})
 
 @media (max-width: 760px) {
   .draw-assignment__side-card {
-    --card---padding: var(--origam-space---5);
+    padding: var(--origam-space---5);
   }
 
   .draw-assignment__pools {

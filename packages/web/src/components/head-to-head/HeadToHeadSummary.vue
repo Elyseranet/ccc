@@ -16,7 +16,6 @@
         rounded="xl"
         border
         elevation="md"
-        padding="var(--card---padding, var(--origam-space---8))"
       >
         <template #default>
           <div class="head-to-head-summary__duel-grid">
@@ -103,7 +102,6 @@
           rounded="xl"
           border
           elevation="md"
-          padding="var(--card---padding, var(--origam-space---6))"
           :aria-labelledby="`head-to-head-player-${player.side}-name`"
           :data-cy="`head-to-head-player-card-${player.side}`"
         >
@@ -268,6 +266,14 @@ defineExpose({})
 </script>
 
 <style scoped lang="scss">
+.head-to-head-summary__duel {
+  padding: var(--origam-space---8);
+}
+
+.head-to-head-summary__player {
+  padding: var(--origam-space---6);
+}
+
 .head-to-head-summary {
   &__section {
     padding-top: var(--head-to-head-summary---section-gap, var(--origam-space---8));
@@ -417,7 +423,7 @@ defineExpose({})
 
   @media (max-width: 760px) {
     &__duel {
-      --card---padding: var(--origam-space---5);
+      padding: var(--origam-space---5);
     }
 
     &__duel-grid {
@@ -425,7 +431,7 @@ defineExpose({})
     }
 
     &__player {
-      --card---padding: var(--origam-space---5);
+      padding: var(--origam-space---5);
     }
 
     &__mid {
