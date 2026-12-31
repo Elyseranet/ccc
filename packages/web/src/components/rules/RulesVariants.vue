@@ -27,7 +27,6 @@
           rounded="xl"
           border
           elevation="md"
-          padding="6"
           class="rules-variants__card"
           :data-cy="variant.dataCy"
         >
@@ -155,6 +154,10 @@ defineExpose({})
     margin: var(--origam-space---5) 0 0;
     color: var(--origam-color__text---secondary);
   }
+}
+
+.rules-variants__card {
+  padding: var(--origam-space---6);
 }
 
 @media (max-width: 1100px) {

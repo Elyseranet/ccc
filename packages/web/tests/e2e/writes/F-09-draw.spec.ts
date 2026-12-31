@@ -41,7 +41,7 @@ test.describe('admin participants : refus après la validation du tirage', () =>
     await createValidatedPoolDraw(context.request, edition)
     await page.getByRole('button', { name: `Retirer ${seed.displayName}` }).click()
 
-    await expect(page.getByRole('status').filter({ hasText: 'Les inscriptions sont closes' })).toBeVisible()
+    await expect(page.getByRole('status').filter({ hasText: 'Les inscriptions sont closes :' })).toBeVisible()
     await expect(page.getByTestId('participant-read-only')).toBeVisible()
     await expect(page.getByTestId('participant-remove')).toHaveCount(0)
     await expect(page.getByTestId('participant-search')).toHaveCount(0)
@@ -62,7 +62,7 @@ test.describe('admin participants : refus après la validation du tirage', () =>
     await createValidatedPoolDraw(context.request, edition)
     await option.click()
 
-    await expect(page.getByRole('status').filter({ hasText: 'Les inscriptions sont closes' })).toBeVisible()
+    await expect(page.getByRole('status').filter({ hasText: 'Les inscriptions sont closes :' })).toBeVisible()
     await expect(page.getByTestId('participant-read-only')).toBeVisible()
     await expect(page.getByTestId('participant-search')).toHaveCount(0)
     const after = await participantsOf(page, edition)

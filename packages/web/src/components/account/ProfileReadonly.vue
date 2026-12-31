@@ -11,7 +11,7 @@
     <template #value="{ item }">
       <span class="profile-readonly__cell">
         <span>{{ item.value }}</span>
-        <small class="profile-readonly__note">{{ item.note }}</small>
+        <small class="profile-readonly__note">{{ (item as IProfileReadonlyItem).note }}</small>
       </span>
     </template>
   </origam-data-list>

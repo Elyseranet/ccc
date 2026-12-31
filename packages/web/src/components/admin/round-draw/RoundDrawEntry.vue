@@ -61,7 +61,6 @@
             rounded="xl"
             border
             elevation="md"
-            padding="0"
             class="round-draw-entry__card"
             :class="{ 'round-draw-entry__card--new': item.arrived }"
             :data-arrived="item.arrived || undefined"
@@ -108,7 +107,6 @@
             border
             border-color="var(--origam-color__action--secondary---bg)"
             elevation="md"
-            padding="0"
             class="round-draw-entry__card round-draw-entry__card--next"
           >
             <template #default>

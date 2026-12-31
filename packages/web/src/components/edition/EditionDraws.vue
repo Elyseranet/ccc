@@ -34,7 +34,6 @@
           rounded="xl"
           border
           elevation="md"
-          padding="6"
           aria-labelledby="edition-draws-rec-pools-title"
           class="edition-draws__pools"
           data-cy="edition-draws-rec-pools"
@@ -170,7 +169,6 @@
         rounded="xl"
         border
         elevation="md"
-        padding="6"
         aria-labelledby="edition-draws-pools-title"
         class="edition-draws__pools"
         data-cy="edition-draws-pools"
@@ -529,6 +527,10 @@ defineExpose({})
     font-size: var(--origam-font__size---xs);
     color: var(--origam-color__action--secondary---fgSubtle);
   }
+}
+
+.edition-draws__pools {
+  padding: var(--origam-space---6);
 }
 
 @media (max-width: 1100px) {

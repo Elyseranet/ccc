@@ -76,7 +76,6 @@
         rounded="xl"
         border
         elevation="md"
-        padding="6"
         class="rules-game__note"
         data-cy="rules-note"
       >
@@ -251,6 +250,10 @@ defineExpose({})
   &__golden-heading {
     margin-top: var(--origam-space---6);
   }
+}
+
+.rules-game__note {
+  padding: var(--origam-space---6);
 }
 
 @media (max-width: 1100px) {

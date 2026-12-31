@@ -131,6 +131,8 @@ test.describe('face-à-face : comportement sur les vraies données', () => {
   })
 
   test('le tableau défilant est une région nommée, focalisable au clavier', async ({ page }) => {
+    // Origam ne nomme la région et ne pose le tabindex que si le tableau déborde (#1549).
+    await page.setViewportSize({ width: 390, height: 844 })
     await hydrated(page, pairUrl(ids.a, ids.b))
     const region = page.getByRole('region', { name: 'Historique des rencontres' })
     await expect(region).toBeVisible()

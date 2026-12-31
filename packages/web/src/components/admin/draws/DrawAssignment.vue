@@ -181,7 +181,6 @@
         rounded="xl"
         border
         elevation="md"
-        padding="6"
         class="draw-assignment__side-card"
         :aria-labelledby="`${titleId}-params`"
         data-cy="draw-side-params"
@@ -215,7 +214,6 @@
         rounded="xl"
         border
         elevation="md"
-        padding="6"
         class="draw-assignment__side-card"
         :aria-labelledby="`${titleId}-rest`"
         data-cy="draw-rest"
@@ -262,7 +260,6 @@
         rounded="xl"
         border
         elevation="md"
-        padding="6"
         class="draw-assignment__side-card"
         :aria-labelledby="`${titleId}-seeds`"
         data-cy="draw-seeds-list"
@@ -678,6 +675,10 @@ defineExpose({})
 @keyframes draw-assignment-pop {
   0% { opacity: 0; visibility: hidden; transform: translateX(var(--origam-space---6)) scale(0.6); }
   45% { opacity: 1; transform: scale(1.06); background: var(--origam-color__action--primary---bg); color: var(--origam-color__action--primary---fg); }
+}
+
+.draw-assignment__side-card {
+  padding: var(--origam-space---6);
 }
 
 @media (max-width: 1200px) {

@@ -27,7 +27,7 @@
               :text="row.initials"
               :image="row.avatarUrl ?? undefined"
               rounded="full"
-              size="40"
+              :size="40"
               class="edition-participants__avatar"
               aria-hidden="true"
             />

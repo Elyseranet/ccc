@@ -219,8 +219,9 @@ test.describe('admin matchs : écritures sur une édition créée par le test', 
 
     await page.getByTestId(`admin-match-enter-${first!.id}`).click()
     await expect(page.getByTestId('admin-score-form')).toBeVisible()
+    // Attendre la fin de l'animation d'ouverture avant de mesurer.
+    await expect.poll(async () => Math.round((await page.locator('[role=dialog]').first().boundingBox())!.x)).toBe(0)
     const dialog = (await page.locator('[role=dialog]').first().boundingBox())!
-    expect(Math.round(dialog.x)).toBe(0)
     expect(Math.round(dialog.width)).toBe(390)
     expect(Math.round(dialog.y + dialog.height)).toBe(844)
     const box = (await page.getByTestId('admin-score-validate').boundingBox())!

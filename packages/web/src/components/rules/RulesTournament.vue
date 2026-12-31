@@ -22,7 +22,6 @@
           rounded="xl"
           border
           elevation="md"
-          padding="6"
           class="rules-tournament__card"
           :data-cy="card.dataCy"
         >
@@ -162,6 +161,10 @@ defineExpose({})
       color: var(--origam-color__text---secondary);
     }
   }
+}
+
+.rules-tournament__card {
+  padding: var(--origam-space---6);
 }
 
 @media (max-width: 1100px) {

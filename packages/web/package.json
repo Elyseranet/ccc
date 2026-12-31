@@ -34,10 +34,11 @@
     "audit:spacing": "playwright test --config playwright.audit.config.ts"
   },
   "dependencies": {
+    "@mdi/font": "^7.4.47",
     "@pinia/nuxt": "^1.0.3",
     "dotenv": "^16.6.1",
     "nodemailer": "^10.2.0",
-    "origam": "^2.39.0",
+    "origam": "^2.54.1",
     "pg": "^8.16.3",
     "pinia": "^4.1.0",
     "reflect-metadata": "^0.2.2",

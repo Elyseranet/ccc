@@ -1,8 +1,6 @@
 <template>
   <section
     class="palmares-ranking-table"
-    :aria-label="caption"
-    tabindex="0"
     :data-cy="dataCy"
   >
     <app-data-table

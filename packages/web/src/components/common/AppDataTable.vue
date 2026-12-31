@@ -103,7 +103,7 @@ defineExpose({})
 
 <style scoped lang="scss">
 // Défaut Origam (fiche docs/tickets/origam/data-table-th-align-end-sans-effet.md, à déposer) : `text-align: end` de `--align-end` n'atteint pas le `th` (calculé à `start`).
-:deep(th.origam-data-table-cell--align-end) {
+:deep(th.origam-data-table-cell.origam-data-table-cell--align-end) {
   text-align: end;
 }
 

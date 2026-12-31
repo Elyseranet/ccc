@@ -31,8 +31,6 @@ import type { IOrigamTheme } from 'origam/interfaces'
  *   - `.origam-btn.origam-btn.origam-btn--variant-outlined, … --variant-ghost` (`--origam-btn---border-compensation: 0px` : depuis Origam 2.37.20 (#1261) les boutons outlined et ghost rétrécissent de 2 × le filet ; la maquette les garde à la largeur d'avant ; jeton interne, aucune prop) : à déposer chez Origam ;
  *   - `.origam-btn.origam-btn--variant-outlined.origam-btn--size-x-large` (filet compté dans le padding) :
  *     Elyseranet/origam#1261 ;
- *   - `.origam-table.origam-table[tabindex="0"]` et son `.origam-table__wrapper` (la racine focalisable devient le conteneur qui défile : le wrapper
- *     défilant n'accepte aucun `tabindex`) : fiche `docs/tickets/origam/table-conteneur-defilant-non-focalisable.md` (à déposer) ;
  *   - `.origam-table .origam-table__wrapper.origam-table__wrapper td` (séparateur de ligne en haut) :
  *     Elyseranet/origam#1262 ;
  *   - `.origam-breadcrumb .origam-breadcrumb__items.origam-breadcrumb__items` (interligne du fil d'Ariane,
@@ -96,7 +94,6 @@ export const CCC_HH_BASE: IOrigamTheme = {
       color: 'var(--origam-color__text---secondary)',
       bgColor: 'var(--origam-color__surface---overlay)'
     },
-    'origam-chip-group': { column: false },
     'origam-badge': { rounded: 'full', inline: true },
     'origam-tabs': { variant: 'pills', rounded: 'full', density: 'default', color: 'secondary' },
     'origam-tab': { fontWeight: 'bold' },
@@ -119,7 +116,7 @@ export const CCC_HH_BASE: IOrigamTheme = {
     'origam-list-item': { rounded: 'lg' },
     'origam-data-list': { density: 'compact', rounded: 'lg', border: true },
     'origam-bracket': {
-      variant: 'single-elimination',
+      type: 'single-elimination',
       color: 'primary',
       density: 'compact',
       showScores: true,
@@ -137,6 +134,7 @@ export const CCC_HH_BASE: IOrigamTheme = {
       size: 'large',
       color: 'primary',
       bgColor: 'primary',
+      rounded: 'full',
       showFirstLastPage: false
     },
     'origam-breadcrumb': { density: 'compact', divider: '›' },
@@ -155,11 +153,9 @@ export const CCC_HH_BASE: IOrigamTheme = {
     'origam-password-field': { variant: 'outlined', rounded: 'full', density: 'default' }
   },
 
-  // Échappement `cssVars` : Origam décale le libellé d'un bouton de `--origam-btn---text-indent` (0,16 em, pour centrer un
-  // texte à interlettrage large). Les boutons du Happy Hour ont un interlettrage normal : l'indentation est donc nulle.
+  // Échappement `cssVars`.
   // Tableaux (F-00g) : ni une prop ni un token sémantique n'expriment ces valeurs ; chaque entrée pointe vers un token existant.
   cssVars: {
-    '--origam-btn---text-indent': '0',
     // Centre de contrôle (F-07, option 1) : « fait » en vert, indicateur et connecteur. La couleur de l'étape en cours est posée par
     // `main.css` (Elyseranet/origam#1339 : une seule variable pour « fait » et « en cours »).
     '--origam-stepper---color': 'var(--origam-color__feedback--success---fgSubtle)',
@@ -259,6 +255,8 @@ export const CCC_HH_BASE: IOrigamTheme = {
     // Pastilles (F-00q) : la maquette donne 4 px / 12 px de padding et une interligne de 1,3 (snug) pour du texte xs, soit 24,64 px de haut ; Origam fixe line-height: 1 et mesure la hauteur en content-box (`size` small : 24 px, padding 0 10 px).
     '--origam-chip---height-sm': 'calc(var(--origam-font__size---xs) * var(--origam-font__lineHeight---snug) + 2 * var(--origam-space---1))',
     '--origam-chip---padding-sm': 'var(--origam-space---3)',
+    // Bouton désactivé : depuis Origam 2.50 (#1097) il lit ce jeton ; la maquette veut le texte tertiaire, pas `fgDisabled`.
+    '--origam-btn---color-disabled': 'var(--origam-color__text---tertiary)',
     // Pagination (F-04-PAG) : page courante en or plein, les autres en texte secondaire.
     '--origam-pagination--primary---background-color': 'transparent',
     '--origam-pagination--primary---color': 'var(--origam-color__text---secondary)',

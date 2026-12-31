@@ -100,9 +100,7 @@
               <origam-table
                 v-else-if="block.isTable"
                 class="legal-page__table"
-                role="region"
-                tabindex="0"
-                :aria-label="block.table?.scrollLabel"
+                :scrollable-label="block.table?.scrollLabel"
                 :caption="block.table?.caption"
                 caption-visible
               >
@@ -178,7 +176,6 @@
           border
           border-color="var(--origam-color__border---subtle)"
           elevation="md"
-          padding="6"
           aria-labelledby="legal-related-title"
           data-cy="legal-related"
         >
@@ -408,6 +405,10 @@ defineExpose({})
     padding: 0;
     list-style: none;
   }
+}
+
+.legal-page__card {
+  padding: var(--origam-space---6);
 }
 
 @media (max-width: 760px) {

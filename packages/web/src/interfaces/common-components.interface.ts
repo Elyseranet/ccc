@@ -97,7 +97,7 @@ export interface IConfirmDialogProps {
   /** Préfixe des `data-cy` : `{préfixe}-dialog`, `{préfixe}-cancel`, `{préfixe}-confirm`. */
   cyPrefix: string
   confirmColor?: string
-  confirmSize?: string
+  confirmSize?: TSize
   confirmElevation?: string
   /** Bouton de confirmation inactif tant que la saisie demandée (F-26 : le code de l'édition) n'est pas faite. */
   confirmDisabled?: boolean
