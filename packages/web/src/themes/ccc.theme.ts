@@ -96,7 +96,6 @@ export const CCC_HH_BASE: IOrigamTheme = {
       color: 'var(--origam-color__text---secondary)',
       bgColor: 'var(--origam-color__surface---overlay)'
     },
-    'origam-chip-group': { column: false },
     'origam-badge': { rounded: 'full', inline: true },
     'origam-tabs': { variant: 'pills', rounded: 'full', density: 'default', color: 'secondary' },
     'origam-tab': { fontWeight: 'bold' },
@@ -119,7 +118,7 @@ export const CCC_HH_BASE: IOrigamTheme = {
     'origam-list-item': { rounded: 'lg' },
     'origam-data-list': { density: 'compact', rounded: 'lg', border: true },
     'origam-bracket': {
-      variant: 'single-elimination',
+      type: 'single-elimination',
       color: 'primary',
       density: 'compact',
       showScores: true,
@@ -155,11 +154,9 @@ export const CCC_HH_BASE: IOrigamTheme = {
     'origam-password-field': { variant: 'outlined', rounded: 'full', density: 'default' }
   },
 
-  // Échappement `cssVars` : Origam décale le libellé d'un bouton de `--origam-btn---text-indent` (0,16 em, pour centrer un
-  // texte à interlettrage large). Les boutons du Happy Hour ont un interlettrage normal : l'indentation est donc nulle.
+  // Échappement `cssVars`.
   // Tableaux (F-00g) : ni une prop ni un token sémantique n'expriment ces valeurs ; chaque entrée pointe vers un token existant.
   cssVars: {
-    '--origam-btn---text-indent': '0',
     // Centre de contrôle (F-07, option 1) : « fait » en vert, indicateur et connecteur. La couleur de l'étape en cours est posée par
     // `main.css` (Elyseranet/origam#1339 : une seule variable pour « fait » et « en cours »).
     '--origam-stepper---color': 'var(--origam-color__feedback--success---fgSubtle)',

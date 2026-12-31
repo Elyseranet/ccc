@@ -12,7 +12,7 @@
         <origam-skeleton
           v-for="line in skeletonLines"
           :key="line"
-          variant="text"
+          shape="text"
         />
       </template>
     </origam-skeleton-group>

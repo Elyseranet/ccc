@@ -8,7 +8,8 @@ export default defineNuxtConfig({
   compatibilityDate: '2025-07-15',
   devtools: { enabled: process.env.E2E !== 'true' },
   modules: ['origam/nuxt', '@pinia/nuxt'],
-  css: ['~/assets/css/main.css'],
+  // Depuis Origam 2.50.28 le module est « lite » par défaut : la police d'icônes MDI n'est plus embarquée d'office.
+  css: ['@mdi/font/css/materialdesignicons.css', '~/assets/css/main.css'],
   srcDir: 'src',
   serverDir: 'src/server',
   // T-ARCH-01 (ARCH-1) : `src/utils/` mêle utils navigateur et serveur. Aucun scan d'auto-import

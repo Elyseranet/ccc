@@ -68,6 +68,7 @@
 <script setup lang="ts">
 import { computed, ref } from 'vue'
 import { OrigamBtn, OrigamChip } from 'origam/components'
+import type { IDataTableSortItem } from 'origam/interfaces'
 import AppDataTable from '~/components/common/AppDataTable.vue'
 import EditionChip from '~/components/edition/EditionChip.vue'
 import { useT } from '~/composables/useT'
@@ -110,9 +111,9 @@ const headers = computed(() => ADMIN_EDITION_COLUMNS.map(column => ({
   minWidth: column.minWidth,
   nowrap: true
 })))
-const sortBy = ref<Array<{ key: string, order?: boolean | 'asc' | 'desc' }>>([...ADMIN_EDITIONS_DEFAULT_SORT])
-const handleSortBy = (value: Array<{ key: string, order?: boolean | 'asc' | 'desc' }>) => {
-  sortBy.value = value
+const sortBy = ref<IDataTableSortItem[]>([...ADMIN_EDITIONS_DEFAULT_SORT])
+const handleSortBy = (value: readonly IDataTableSortItem[]) => {
+  sortBy.value = [...value]
 }
 
 /*********************************************************

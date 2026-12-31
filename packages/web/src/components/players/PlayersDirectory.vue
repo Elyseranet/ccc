@@ -71,6 +71,7 @@
 
 <script setup lang="ts">
 import { computed } from 'vue'
+import type { IDataTableSortItem } from 'origam/interfaces'
 import AppDataTable from '~/components/common/AppDataTable.vue'
 import AppPagination from '~/components/common/AppPagination.vue'
 import type { ICompetitorListItem } from '~/interfaces/competitor.interface'
@@ -114,7 +115,7 @@ const headers = computed(() => PLAYERS_COLUMNS.map(column => ({
   sort: PLAYERS_KEEP_SERVER_ORDER
 })))
 const sortBy = computed(() => [{ key: props.sort, order: props.order }])
-const handleSortBy = (value: Array<{ key: string, order?: boolean | string }>) => {
+const handleSortBy = (value: readonly IDataTableSortItem[]) => {
   const [first] = value
   if (!first) {
     emits('update:sort', { sort: props.sort, order: props.order === SORT_ORDER.ASC ? SORT_ORDER.DESC : SORT_ORDER.ASC })
