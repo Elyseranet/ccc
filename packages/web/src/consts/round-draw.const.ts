@@ -4,6 +4,7 @@ import { API_ERROR_CODE } from '../enums/api-error-code.enum.js'
 import type { TSidePosition } from '../types/draw.type.js'
 import type { ITranslatableText } from '../interfaces/common-components.interface.js'
 import { POOL_DRAW_ERROR_MESSAGES } from './pool-draw.const.js'
+import type { TStatus } from 'origam/types'
 
 /** Clés de cache des lectures de la page (fixes : l'édition active n'est connue qu'après le chargement des éditions). */
 export const ROUND_DRAW_PREVIEW_CACHE_KEY = 'admin-round-draw-preview'
@@ -66,7 +67,7 @@ export const ROUND_DRAW_WAIT_ROUND_TEXTS: Partial<Record<ROUND_KIND, ITranslatab
 }
 
 /** Gravité de l'alerte de chaque état sans saisie (valeurs de `origam-alert`) : le vivier qui ne se tire pas est une erreur, la fin de la phase finale un succès, le reste une information. */
-export const ROUND_DRAW_STATE_STATUS: Record<ROUND_DRAW_VIEW, string> = {
+export const ROUND_DRAW_STATE_STATUS: Record<ROUND_DRAW_VIEW, TStatus> = {
   [ROUND_DRAW_VIEW.QUALIFICATION_PENDING]: 'info',
   [ROUND_DRAW_VIEW.PREVIOUS_INCOMPLETE]: 'info',
   [ROUND_DRAW_VIEW.FINISHED]: 'success',
